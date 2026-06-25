@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO OBLIGATORIO</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <h1>Bienvenido al registro</h1>
+
+    <form id="registro">
+        <label for="nombre">Nombre</label> <br>
+        <input type="text" name="nombre" id="nombre"> <br>
+        <span class="mensageError" id="errorNombre"></span>
+
+        <label for="apellido">Apellido</label> <br>
+        <input type="text" name="apellido" id="apellido"> <br>
+        <span class="mensageError" id="errorApellido"></span>
+
+        <label for="email">Email</label> <br>
+        <input type="email" name="email" id="email"> <br>
+        <span class="mensageError" id="errorEmail"></span>
+
+        <label for="edad">Edad</label> <br>
+        <input type="number" name="edad" id="edad"> <br>
+        <span class="mensageError" id="errorEdad"></span>
+
+        <br>
+
+        <button type="submit" id="btnGuardar">Enviar Datos</button>
+    </form>
+
+    <br>
+    
+    <hr>
+
+    <button id="btnCargar">Cargar registros anteriores</button>
+
+    <p id="resultados"></p>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
